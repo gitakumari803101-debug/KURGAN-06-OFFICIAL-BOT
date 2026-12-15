@@ -1,0 +1,2 @@
+# KURGAN 06 | OFFICIAL BOT — PaaS Process Declaration (Railway / Render / Heroku)
+web: python main.py

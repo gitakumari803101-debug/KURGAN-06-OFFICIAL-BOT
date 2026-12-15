@@ -1,0 +1,5 @@
+# KURGAN 06 | OFFICIAL BOT — Python Dependencies
+# Compatible with Android (Pydroid 3), Replit, and Linux VPS (Python 3.10+)
+discord.py>=2.4.0
+aiosqlite>=0.20.0
+python-dotenv>=1.0.1

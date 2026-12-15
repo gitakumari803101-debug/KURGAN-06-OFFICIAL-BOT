@@ -1,0 +1,6 @@
+{
+  "name": "KURGAN 06 | Official Discord Bot Workbench",
+  "description": "Production-ready Python discord.py v2.0+ bot generator, interactive Discord simulator, and deployment suite for KURGAN 06 | OFFICIAL BOT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
